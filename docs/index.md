@@ -1,5 +1,7 @@
 # gld-arrow-fortran
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 gld-arrow-fortran exports and imports contiguous numeric Fortran arrays
 through the Arrow C Data Interface. The code is Fortran plus a tiny C file
 that only defines the ABI structs for size checks. It does not link libarrow.
